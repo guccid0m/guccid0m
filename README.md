@@ -39,5 +39,5 @@ I specialize in supply chain operations, inventory management, and operational l
 
 ### 🧠 Random Fact of the Day
 <!-- FACT-START -->
-> 💡 **Did you know?** Tehran is the most expensive city on earth.
+> 💡 **Did you know?** If you put a drop of liquor on a scorpion, it will instantly go mad and sting itself to death.
 <!-- FACT-END -->
