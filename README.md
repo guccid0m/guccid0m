@@ -39,5 +39,5 @@ I specialize in supply chain operations, inventory management, and operational l
 
 ### 🧠 Random Fact of the Day
 <!-- FACT-START -->
-> 💡 **Did you know?** Donald Duck comics were banned from Finland because he doesn`t wear pants!
+> 💡 **Did you know?** Samuel Clemens (Mark Twain) was born on and died on days when Halley’s Comet can be seen.
 <!-- FACT-END -->
