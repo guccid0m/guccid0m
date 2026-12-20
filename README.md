@@ -39,5 +39,5 @@ I specialize in supply chain operations, inventory management, and operational l
 
 ### 🧠 Random Fact of the Day
 <!-- FACT-START -->
-> 💡 **Did you know?** Samuel Clemens (Mark Twain) was born on and died on days when Halley’s Comet can be seen.
+> 💡 **Did you know?** A man named Charles Osborne had the hiccups for 69 years!
 <!-- FACT-END -->
