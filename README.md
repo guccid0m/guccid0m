@@ -39,5 +39,5 @@ I specialize in supply chain operations, inventory management, and operational l
 
 ### 🧠 Random Fact of the Day
 <!-- FACT-START -->
-> 💡 **Did you know?** The name of all continents in the world end with the same letter that they start with.
+> 💡 **Did you know?** In 1980, a Las Vegas hospital suspended workers for betting on when patients would die.
 <!-- FACT-END -->
