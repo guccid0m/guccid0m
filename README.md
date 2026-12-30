@@ -39,5 +39,5 @@ I specialize in supply chain operations, inventory management, and operational l
 
 ### 🧠 Random Fact of the Day
 <!-- FACT-START -->
-> 💡 **Did you know?** The male seahorse carries the eggs until they hatch instead of the female.
+> 💡 **Did you know?** A “quidnunc” is a person who is eager to know the latest news and gossip.
 <!-- FACT-END -->
